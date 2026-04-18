@@ -1,0 +1,312 @@
+<!DOCTYPE html>
+<html lang="id">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self'; style-src 'self' https://fonts.googleapis.com; font-src https://fonts.gstatic.com; img-src 'self' data: https:; frame-src https://www.google.com; object-src 'none'; base-uri 'self'; form-action 'self'; frame-ancestors 'none'; upgrade-insecure-requests" />
+    <meta name="referrer" content="strict-origin-when-cross-origin" />
+    <meta http-equiv="Permissions-Policy" content="geolocation=(), microphone=(), camera=()" />
+    <title>Studio Gigi</title>
+    <meta
+      name="description"
+      content="Website profil Studio Gigi untuk konsultasi, perawatan gigi, veneer, scaling, dan pemasangan behel."
+    />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@500;600;700&family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <div class="site-shell">
+      <header class="topbar">
+        <a class="brand" href="#home" aria-label="Studio Gigi">
+          <img class="brand-logo" src="logo-studio-gigi.png" alt="Logo Studio Gigi" />
+          <span>
+            <strong>Studio Gigi</strong>
+            <small>by drg. Lisye Loei</small>
+          </span>
+        </a>
+
+        <button class="menu-toggle" aria-expanded="false" aria-controls="site-menu">
+          Menu
+        </button>
+
+        <nav id="site-menu" class="site-menu" aria-label="Navigasi utama">
+          <a href="#lokasi">Lokasi</a>
+          <a href="#layanan">Layanan</a>
+          <a href="#dokter">Dokter</a>
+          <a href="#tentang">Tentang</a>
+          <a href="#testimoni">Testimoni</a>
+          <a href="#kontak">Kontak</a>
+          <a class="button button-small" href="reservasi.html">Reservasi Online</a>
+        </nav>
+      </header>
+
+      <main>
+        <section class="hero" id="home">
+          <div class="hero-copy">
+            <p class="eyebrow">Klinik gigi modern di Ambon</p>
+            <h1>Senyum sehat dimulai dari perawatan gigi yang rutin, teliti, dan nyaman.</h1>
+            <p class="hero-text">
+              Studio Gigi membantu pasien anak hingga dewasa dengan layanan
+              konsultasi, scaling, tambal gigi, veneer, dan perawatan estetik
+              dalam suasana klinik yang tenang dan ramah.
+            </p>
+            <div class="hero-actions">
+              <a class="button" href="https://wa.me/6285117657294" target="_blank" rel="noreferrer">
+                Konsultasi via WhatsApp
+              </a>
+              <a class="button button-secondary" href="reservasi.html">Reservasi Online</a>
+            </div>
+
+            <ul class="hero-points">
+              <li>Dokter berpengalaman dan ramah</li>
+              <li>Alat steril dan standar kebersihan tinggi</li>
+              <li>Jadwal fleksibel untuk pasien sibuk</li>
+            </ul>
+          </div>
+
+          <div class="hero-card">
+            <div class="hero-card-glow"></div>
+            <img class="hero-logo" src="logo-studio-gigi.png" alt="Logo Studio Gigi" />
+            <p class="card-label">Promo bulan April 2026</p>
+            <h2>Scaling + konsultasi</h2>
+            <p class="price">Mulai dari Rp250.000</p>
+            <p class="card-text">
+              Cocok untuk pembersihan karang gigi rutin dan pemeriksaan awal
+              kondisi gigi Anda.
+            </p>
+            <div class="schedule-box" id="janji">
+              <strong>Jam praktik <span>Senin - Sabtu</span> </strong>
+              <span>10:00 - 20:00 WIT</span>
+            </div>
+          </div>
+        </section>
+
+        <section class="section location-inline" id="lokasi">
+          <div class="section-heading section-heading-centered section-heading-location">
+            <p class="eyebrow">Lokasi klinik</p>
+            <h2>Temukan Studio Gigi dengan mudah di Ambon</h2>
+          </div>
+          <div class="map-section">
+            <div class="map-copy">
+              <p class="section-text">
+                Studio Gigi berlokasi di Jl. Setia Budhi No. 56, Ambon. Pasien
+                dapat menggunakan Google Maps untuk navigasi langsung ke klinik.
+              </p>
+              <a
+                class="button"
+                href="https://www.google.com/maps/place/Studio+Gigi+Ambon/@-3.6981963,128.1790741,17z/data=!3m1!4b1!4m6!3m5!1s0x2d6ce941d250a479:0x253985f97d0233!8m2!3d-3.6981963!4d128.181649!16s%2Fg%2F11xyz6gbv8?entry=ttu&g_ep=EgoyMDI2MDQxMi4wIKXMDSoASAFQAw%3D%3D"
+                target="_blank"
+                rel="noreferrer"
+              >
+                Buka di Google Maps
+              </a>
+            </div>
+            <div class="map-card">
+              <iframe
+                title="Lokasi Studio Gigi Ambon"
+                src="https://www.google.com/maps?q=-3.6981963,128.181649&z=17&output=embed"
+                loading="lazy"
+                referrerpolicy="no-referrer-when-downgrade"
+              ></iframe>
+            </div>
+          </div>
+        </section>
+
+        <section class="stats">
+          <article>
+            <strong>1.200+</strong>
+            <span>Pasien puas</span>
+          </article>
+          <article>
+            <strong>8+</strong>
+            <span>Tahun pengalaman</span>
+          </article>
+          <article>
+            <strong>4,9/5</strong>
+            <span>Rating ulasan pasien</span>
+          </article>
+        </section>
+
+        <section class="section" id="tentang">
+          <div class="section-heading section-heading-centered section-heading-about">
+            <p class="eyebrow">Kenapa memilih kami</p>
+            <h2>Klinik yang dirancang untuk membuat pasien lebih tenang</h2>
+          </div>
+          <div class="feature-grid">
+            <article class="feature-card">
+              <h3>Ruang nyaman</h3>
+              <p>
+                Interior bersih, terang, dan menenangkan agar pasien lebih rileks
+                sejak pertama datang.
+              </p>
+            </article>
+            <article class="feature-card">
+              <h3>Informasi jelas</h3>
+              <p>
+                Dokter menjelaskan kondisi, pilihan tindakan, dan estimasi biaya
+                dengan bahasa yang mudah dipahami.
+              </p>
+            </article>
+            <article class="feature-card">
+              <h3>Reservasi cepat</h3>
+              <p>
+                Pemesanan jadwal bisa dilakukan melalui WhatsApp sehingga lebih
+                praktis untuk pasien yang sibuk.
+              </p>
+            </article>
+          </div>
+        </section>
+
+        <section class="section" id="layanan">
+          <div class="section-heading section-heading-centered section-heading-services">
+            <p class="eyebrow">Layanan utama</p>
+            <h2>Perawatan gigi lengkap dalam satu tempat</h2>
+          </div>
+          <div class="service-grid">
+            <article class="service-card">
+              <h3>Scaling & Polishing</h3>
+              <p>
+                Membersihkan karang gigi dan noda untuk menjaga kesehatan gusi
+                serta membuat senyum lebih segar.
+              </p>
+            </article>
+            <article class="service-card">
+              <h3>Tambal Gigi</h3>
+              <p>
+                Menangani gigi berlubang dengan bahan tambal berkualitas agar
+                fungsi dan bentuk gigi tetap optimal.
+              </p>
+            </article>
+            <article class="service-card">
+              <h3>Cabut Gigi</h3>
+              <p>
+                Tindakan pencabutan dengan pendekatan yang lembut, aman, dan
+                didahului konsultasi menyeluruh.
+              </p>
+            </article>
+            <article class="service-card">
+              <h3>Behel & Aligners</h3>
+              <p>
+                Solusi merapikan susunan gigi untuk remaja maupun dewasa dengan
+                pilihan perawatan ortodonti modern.
+              </p>
+            </article>
+            <article class="service-card">
+              <h3>Veneer Estetik</h3>
+              <p>
+                Membantu memperbaiki warna, bentuk, dan tampilan gigi depan agar
+                senyum terlihat lebih percaya diri.
+              </p>
+            </article>
+            <article class="service-card">
+              <h3>Konsultasi Anak</h3>
+              <p>
+                Pemeriksaan gigi anak dengan suasana yang nyaman agar mereka
+                lebih tenang saat menjalani perawatan.
+              </p>
+            </article>
+          </div>
+        </section>
+
+        <section class="section split-section" id="dokter">
+          <div>
+            <p class="eyebrow">Tim dokter</p>
+            <h2>Ditangani oleh dokter yang fokus pada kenyamanan pasien</h2>
+            <p class="section-text">
+              Kami percaya pengalaman ke dokter gigi tidak harus menegangkan.
+              Karena itu, tim kami mengutamakan komunikasi yang jelas, tindakan
+              yang hati-hati, dan edukasi yang mudah dipahami.
+            </p>
+          </div>
+          <div class="doctor-card">
+            <p class="doctor-role">Lead Dentist</p>
+            <h3>drg. Lisye Loei</h3>
+            <p>
+              Berpengalaman dalam perawatan estetik dan preventif, dengan fokus
+              membantu pasien merasa aman sejak konsultasi pertama.
+            </p>
+            <ul>
+              <li>Perawatan estetik senyum</li>
+              <li>Konsultasi pasien dewasa & keluarga</li>
+              <li>Edukasi kebersihan gigi jangka panjang</li>
+            </ul>
+          </div>
+        </section>
+
+        <section class="section" id="testimoni">
+          <div class="section-heading section-heading-centered section-heading-testimonials">
+            <p class="eyebrow">Testimoni pasien</p>
+            <h2>Kesan baik dari pasien yang sudah berkunjung</h2>
+          </div>
+          <div class="testimonial-grid">
+            <article class="testimonial-card">
+              <p>
+                "Dokternya sabar sekali menjelaskan. Anak saya jadi tidak takut
+                lagi ke dokter gigi."
+              </p>
+              <strong>Nadia, ibu rumah tangga</strong>
+            </article>
+            <article class="testimonial-card">
+              <p>
+                "Tempatnya bersih dan proses scaling terasa nyaman. Booking juga
+                cepat lewat WhatsApp."
+              </p>
+              <strong>Rizky, karyawan swasta</strong>
+            </article>
+            <article class="testimonial-card">
+              <p>
+                "Saya veneer di sini dan hasilnya natural. Sangat puas dengan
+                pelayanannya."
+              </p>
+              <strong>Clara, entrepreneur</strong>
+            </article>
+          </div>
+        </section>
+
+        <section class="section contact-section" id="kontak">
+          <div class="contact-copy">
+            <p class="eyebrow">Hubungi kami</p>
+            <h2>Siap menjadwalkan kunjungan pertama Anda?</h2>
+            <p class="section-text">
+              Hubungi tim kami untuk konsultasi awal, pertanyaan layanan, atau
+              reservasi jadwal pemeriksaan.
+            </p>
+            <a class="button" href="https://wa.me/6285117657294" target="_blank" rel="noreferrer">
+              Chat WhatsApp Sekarang
+            </a>
+          </div>
+          <div class="contact-card">
+            <div>
+              <strong>Alamat</strong>
+              <p>Jl. Setia Budhi No. 56, Ambon</p>
+            </div>
+            <div>
+              <strong>Telepon</strong>
+              <p>+62 851-1765-7294</p>
+            </div>
+            <div>
+              <strong>Email</strong>
+              <p>hello@studiogigi.id</p>
+            </div>
+            <div>
+              <strong>Jam Operasional</strong>
+              <p>Senin - Sabtu, 10:00 WIT - 20:00 WIT</p>
+            </div>
+          </div>
+        </section>
+      </main>
+
+      <footer class="footer">
+        <p>© 2026 Studio Gigi. Semua hak dilindungi.</p>
+        <a href="#home">Kembali ke atas</a>
+      </footer>
+    </div>
+
+    <script src="script.js"></script>
+  </body>
+</html>

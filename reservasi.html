@@ -1,0 +1,189 @@
+<!DOCTYPE html>
+<html lang="id">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self'; style-src 'self' https://fonts.googleapis.com; font-src https://fonts.gstatic.com; img-src 'self' data: https:; frame-src https://www.google.com; object-src 'none'; base-uri 'self'; form-action 'self'; frame-ancestors 'none'; upgrade-insecure-requests" />
+    <meta name="referrer" content="strict-origin-when-cross-origin" />
+    <meta http-equiv="Permissions-Policy" content="geolocation=(), microphone=(), camera=()" />
+    <title>Reservasi Online | Studio Gigi</title>
+    <meta
+      name="description"
+      content="Halaman reservasi online Studio Gigi untuk pengisian data pasien dan pembuatan laporan reservasi."
+    />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@500;600;700&family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <div class="site-shell">
+      <header class="topbar">
+        <a class="brand" href="index.html#home" aria-label="Studio Gigi">
+          <img class="brand-logo" src="logo-studio-gigi.png" alt="Logo Studio Gigi" />
+          <span>
+            <strong>Studio Gigi</strong>
+            <small>Reservasi Online</small>
+          </span>
+        </a>
+
+        <nav class="site-menu site-menu-static" aria-label="Navigasi reservasi">
+          <a href="index.html">Kembali ke Beranda</a>
+          <a class="button button-small" href="https://wa.me/6285117657294" target="_blank" rel="noreferrer">
+            WhatsApp Studio Gigi
+          </a>
+        </nav>
+      </header>
+
+      <main>
+        <section class="reservation-shell">
+          <div class="reservation-heading">
+            <p class="eyebrow">Studio Gigi</p>
+            <h1>Reservasi Online</h1>
+          </div>
+
+          <div class="reservation-panel">
+            <aside class="schedule-panel">
+              <div class="schedule-title">
+                <div class="schedule-icon" aria-hidden="true"></div>
+                <div>
+                  <h2>Waktu Praktek</h2>
+                  <p>Silakan pilih jadwal kunjungan yang paling nyaman.</p>
+                </div>
+              </div>
+
+              <div class="schedule-list">
+                <div><span>Senin</span><strong>10:00 WIT - 20:00 WIT</strong></div>
+                <div><span>Selasa</span><strong>10:00 WIT - 20:00 WIT</strong></div>
+                <div><span>Rabu</span><strong>10:00 WIT - 20:00 WIT</strong></div>
+                <div><span>Kamis</span><strong>10:00 WIT - 20:00 WIT</strong></div>
+                <div><span>Jumat</span><strong>10:00 WIT - 20:00 WIT</strong></div>
+                <div><span>Sabtu</span><strong>10:00 WIT - 20:00 WIT</strong></div>
+                <div><span>Minggu</span><strong>By Appointment</strong></div>
+              </div>
+
+              <p class="schedule-note">
+                Tanggal dan waktu reservasi menyesuaikan dengan jadwal yang masih
+                kosong. Tim Studio Gigi akan mengonfirmasi ulang reservasi Anda.
+              </p>
+
+              <div class="reservation-note-card">
+                <strong>Dokumen reservasi</strong>
+                <p>
+                  Setelah form dikirim, sistem akan membuat dokumen Word dan
+                  menyiapkan pesan WhatsApp untuk Studio Gigi.
+                </p>
+              </div>
+            </aside>
+
+            <form id="reservation-form" class="reservation-form reservation-form-panel">
+              <div class="form-grid form-grid-4">
+                <label class="span-2">
+                  Nama *
+                  <input type="text" name="fullName" placeholder="Nama Lengkap Pasien" maxlength="80" autocomplete="name" required />
+                </label>
+                <label>
+                  Tanggal Lahir *
+                  <input type="date" name="birthDate" autocomplete="bday" required />
+                </label>
+                <label>
+                  Jenis Kelamin *
+                  <select name="gender" required>
+                    <option value="">Pilih</option>
+                    <option value="Laki-laki">Laki-laki</option>
+                    <option value="Perempuan">Perempuan</option>
+                  </select>
+                </label>
+              </div>
+
+              <div class="form-grid form-grid-3">
+                <label>
+                  Telepon # *
+                  <input type="tel" name="phone" placeholder="No. Hp / WhatsApp" maxlength="20" inputmode="tel" autocomplete="tel" required />
+                </label>
+                <label>
+                  Email *
+                  <input type="email" name="email" placeholder="Email" maxlength="120" autocomplete="email" required />
+                </label>
+                <label>
+                  Pekerjaan *
+                  <input type="text" name="occupation" placeholder="Pekerjaan" maxlength="80" autocomplete="organization-title" required />
+                </label>
+              </div>
+
+              <div class="form-grid single-column">
+                <label>
+                  Apakah ada penyakit / kondisi khusus yang harus diperhatikan?
+                  <textarea
+                    name="medicalNote"
+                    rows="3"
+                    maxlength="500"
+                    placeholder="Mohon jelaskan jika ada."
+                  ></textarea>
+                </label>
+                <label>
+                  Bagaimana kami bisa bantu?
+                  <textarea
+                    name="complaint"
+                    rows="5"
+                    maxlength="1000"
+                    placeholder="Mohon cantumkan waktu terbaik untuk menghubungi Anda, tanggal/waktu Anda tersedia untuk janji temu, dan alasan kunjungan Anda."
+                    required
+                  ></textarea>
+                </label>
+              </div>
+
+              <div class="form-grid form-grid-4">
+                <label class="span-2">
+                  Pilih layanan *
+                  <select name="service" required>
+                    <option value="">-- pilih --</option>
+                    <option value="Scaling & Polishing">Scaling & Polishing</option>
+                    <option value="Tambal Gigi">Tambal Gigi</option>
+                    <option value="Cabut Gigi">Cabut Gigi</option>
+                    <option value="Behel & Aligners">Behel & Aligners</option>
+                    <option value="Veneer Estetik">Veneer Estetik</option>
+                    <option value="Konsultasi Anak">Konsultasi Anak</option>
+                  </select>
+                </label>
+                <label>
+                  Tanggal Kunjungan *
+                  <input type="date" name="visitDate" required />
+                </label>
+                <label>
+                  Waktu Kunjungan *
+                  <input type="time" name="visitTime" required />
+                </label>
+              </div>
+
+              <div class="form-grid form-grid-3">
+                <label>
+                  Usia *
+                  <input type="number" name="age" placeholder="Contoh: 28" min="1" max="120" required />
+                </label>
+                <label>
+                  Dokter *
+                  <input type="text" name="doctor" value="drg. Lisye Loei" maxlength="80" required />
+                </label>
+                <label>
+                  Catatan tambahan
+                  <input type="text" name="extraNote" placeholder="Tambahkan bila diperlukan" maxlength="150" />
+                </label>
+              </div>
+
+              <div class="form-actions reservation-submit-row">
+                <button type="submit" class="button reservation-submit">Submit Reservasi</button>
+                <a class="button button-secondary" href="index.html">Kembali ke Beranda</a>
+              </div>
+            </form>
+          </div>
+        </section>
+      </main>
+    </div>
+
+    <script src="reservasi.js"></script>
+  </body>
+</html>
